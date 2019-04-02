@@ -11,11 +11,11 @@
 
 ## Tâches
 - [x] Trouver un dataset de selfies
-- [ ] Étudier méthodes de coloration existantes
-- [ ] Eliminer les images qui sont déjà en noir et blanc (if r=g=b)
-- [ ] Transformer les images en noir et blanc
-- [ ] Séparer en train, valid et test set
-- [ ] Créer un model Keras
+- [x] Étudier méthodes de coloration existantes
+- [x] Eliminer les images qui sont déjà en noir et blanc (if r=g=b)
+- [x] Transformer les images en noir et blanc
+- [x] Séparer en train, valid et test set
+- [x] Créer un model Keras
 - [ ] Entrainer le modelè, à voir si différentes données donnent des résultats intéréssants
     - [ ] All
     - [ ] Blancs
@@ -23,6 +23,6 @@
     - [ ] Hommes
     - [ ] Femmes
     - [ ] Chats
-- [ ] Implémenter le modèle dans une application
+- [x] Implémenter le modèle dans une application
 
 
